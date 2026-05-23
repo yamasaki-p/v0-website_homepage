@@ -203,6 +203,18 @@ export default function Home() {
                 </div>
               </div>
 
+              <div>
+                <a
+                  href="https://lp.growthcommit.com/copilot-support/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2.5 text-sm font-medium rounded-lg hover:bg-blue-50 transition-colors"
+                >
+                  サービス詳細（Copilot活用支援）を見る
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              </div>
+
               <hr className="border-gray-200" />
 
               <div className="space-y-3">
