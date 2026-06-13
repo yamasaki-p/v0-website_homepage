@@ -235,6 +235,7 @@ export const caseStudies: CaseStudy[] = [
       industry: "電機メーカー",
       affiliation: "大手電機メーカー 新規事業デザイン部門 マネージャー",
       interviewedAt: "2026.06",
+      imageSrc: "/cases/newbiz-ai-prototyping-interviewee.webp",
     },
     interview: [
       {
