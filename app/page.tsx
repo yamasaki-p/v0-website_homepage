@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
-import { Target, Sparkles, Users, ExternalLink } from "lucide-react"
+import { Target, Sparkles, Users, ExternalLink, ArrowRight } from "lucide-react"
 
 export default function Home() {
   return (
@@ -297,28 +297,40 @@ export default function Home() {
         </div>
         <div className="space-y-6">
           {/* 事例1 */}
-          <div className="bg-white rounded-2xl border border-gray-200 p-5 shadow-md">
+          <Link
+            href="/cases/tax-ai-support"
+            className="block bg-white rounded-2xl border border-gray-200 p-5 shadow-md hover:shadow-lg hover:border-blue-300 transition-all duration-200"
+          >
             <div className="space-y-3">
-              <div>
-                <h3 className="text-lg font-bold text-gray-800">AI駆動開発</h3>
-                <p className="text-sm text-gray-500">大手製造業</p>
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <h3 className="text-lg font-bold text-gray-800">生成AI活用・伴走支援</h3>
+                  <p className="text-sm text-gray-500">大手税理士法人（従業員規模1,200名）</p>
+                </div>
+                <span className="shrink-0 rounded-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs font-semibold px-3 py-1">
+                  事例詳細
+                </span>
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1">支援内容</p>
                   <p className="text-gray-700 text-sm leading-relaxed">
-                    曖昧な要望から要件を整理し、LLM活用アプリの仕様化・開発推進を担当。
+                    業務ヒアリング・活用テーマ整理から、研修・実装の伴走支援までを6ヶ月で一貫して実施。
                   </p>
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1">成果</p>
                   <p className="text-gray-700 text-sm leading-relaxed">
-                    <strong className="text-gray-800">2か月で4プロダクト</strong>をデリバリー。手戻りなく、<strong className="text-gray-800">予定より前倒しで完了</strong>。
+                    <strong className="text-gray-800">約100件</strong>の業務ユースケースを整理、<strong className="text-gray-800">6種類</strong>の研修を運用。AI活用定着の土台を構築。
                   </p>
                 </div>
               </div>
+              <p className="inline-flex items-center gap-1 text-blue-600 font-semibold text-sm">
+                詳しく見る
+                <ArrowRight className="h-4 w-4" />
+              </p>
             </div>
-          </div>
+          </Link>
 
           {/* 事例2 */}
           <div className="bg-white rounded-2xl border border-gray-200 p-5 shadow-md">
@@ -367,6 +379,15 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
+        <div className="text-center">
+          <Link
+            href="/cases"
+            className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold"
+          >
+            支援事例を詳しく見る
+            <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
       </section>
 

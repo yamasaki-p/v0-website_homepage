@@ -23,6 +23,11 @@ const navItems: NavItem[] = [
     icon: <Home className="h-5 w-5" />,
   },
   {
+    title: "支援事例",
+    href: "/cases",
+    icon: <Briefcase className="h-5 w-5" />,
+  },
+  {
     title: "ニュースレター",
     href: "/newsletter/ai-operations",
     icon: <Mail className="h-5 w-5" />,
