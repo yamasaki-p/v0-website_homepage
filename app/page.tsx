@@ -333,28 +333,40 @@ export default function Home() {
           </Link>
 
           {/* 事例2 */}
-          <div className="bg-white rounded-2xl border border-gray-200 p-5 shadow-md">
+          <Link
+            href="/cases/newbiz-ai-prototyping"
+            className="block bg-white rounded-2xl border border-gray-200 p-5 shadow-md hover:shadow-lg hover:border-blue-300 transition-all duration-200"
+          >
             <div className="space-y-3">
-              <div>
-                <h3 className="text-lg font-bold text-gray-800">人材育成PMO</h3>
-                <p className="text-sm text-gray-500">大手人材サービス</p>
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <h3 className="text-lg font-bold text-gray-800">AI駆動開発・高速プロトタイピング</h3>
+                  <p className="text-sm text-gray-500">大手電機メーカー（従業員規模25,000名）</p>
+                </div>
+                <span className="shrink-0 rounded-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs font-semibold px-3 py-1">
+                  事例詳細
+                </span>
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1">支援内容</p>
                   <p className="text-gray-700 text-sm leading-relaxed">
-                    ジュニアPdM約50名向けの育成スキームを設計し、週次で運用・改善を伴走。
+                    新規事業検討プロセスに合わせ、要件整理・仕様設計・プロンプト設計・AIアプリ開発・改善対応までを一体で推進。
                   </p>
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-1">成果</p>
                   <p className="text-gray-700 text-sm leading-relaxed">
-                    <strong className="text-gray-800">上司の育成負荷が軽減</strong>。受講者の思考・業務の型化が進み、成長実感を獲得。
+                    <strong className="text-gray-800">2か月で4つのAIアプリ</strong>をデリバリー。アイデア可視化・KPI・ニュース・市場リサーチの各場面で活用。
                   </p>
                 </div>
               </div>
+              <p className="inline-flex items-center gap-1 text-blue-600 font-semibold text-sm">
+                詳しく見る
+                <ArrowRight className="h-4 w-4" />
+              </p>
             </div>
-          </div>
+          </Link>
 
           {/* 事例3 */}
           <div className="bg-white rounded-2xl border border-gray-200 p-5 shadow-md">
