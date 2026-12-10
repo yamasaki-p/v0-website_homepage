@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
-import { Target, Sparkles, Users, ExternalLink, ArrowRight } from "lucide-react"
+import { Target, Sparkles, Users, ArrowRight } from "lucide-react"
 
 export default function Home() {
   return (
@@ -121,18 +121,6 @@ export default function Home() {
                 </div>
               </div>
 
-              <div>
-                <a
-                  href="https://lp.growthcommit.com/aipm/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2.5 text-sm font-medium rounded-lg hover:bg-blue-50 transition-colors"
-                >
-                  サービス詳細（月額プロマネ）を見る
-                  <ExternalLink className="h-4 w-4" />
-                </a>
-              </div>
-
               <hr className="border-gray-200" />
 
               <div className="space-y-3">
@@ -201,27 +189,6 @@ export default function Home() {
                     </li>
                   </ul>
                 </div>
-              </div>
-
-              <div className="flex flex-col gap-3">
-                <a
-                  href="https://lp.growthcommit.com/copilot-support/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2.5 text-sm font-medium rounded-lg hover:bg-blue-50 transition-colors"
-                >
-                  サービス詳細（Copilot活用支援）を見る
-                  <ExternalLink className="h-4 w-4" />
-                </a>
-                <a
-                  href="https://lp.growthcommit.com/claude-bootcamp/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2.5 text-sm font-medium rounded-lg hover:bg-blue-50 transition-colors"
-                >
-                  サービス詳細（AIエージェントビルダー養成講座）を見る
-                  <ExternalLink className="h-4 w-4" />
-                </a>
               </div>
 
               <hr className="border-gray-200" />
